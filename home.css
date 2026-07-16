@@ -1,0 +1,95 @@
+
+    body {
+      font-family: 'Lato', sans-serif;
+      margin: 0;
+      background-size: cover;
+      background-position: center;
+      transition: background-image 3s ease-in-out;
+    }
+
+    /* ===== HEADER STRIP ===== */
+    .header-strip {
+      background-color: #002b5c;
+      color: #fff;
+      padding: 10px;
+    }
+    .header-strip .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .header-strip img { height: 50px; }
+    .header-title {
+      font-weight: 800;
+      font-size: 26px;
+      text-align: center;
+      flex: 2;
+    }
+    .header-info {
+      text-align: right;
+      font-size: 14px;
+      flex: 1;
+    }
+
+    /* ===== NAVBAR ===== */
+    .navbar {
+      background-color: #004080;
+      border: none;
+      margin-bottom: 0;
+    }
+    .navbar-nav > li > a {
+      color: #fff !important;
+      font-weight: 500;
+    }
+    .navbar-nav > li > a:hover {
+      background-color: #002b5c !important;
+      color: #ffd700 !important;
+    }
+    .navbar-right .btn-warning {
+      margin-top: 5px;
+      font-weight: 600;
+    }
+
+    /* ===== NOTICE BAR ===== */
+    .notice-bar {
+      background-color: #ffd700;
+      color: #000;
+      font-weight: 600;
+      text-align: center;
+      padding: 8px 0;
+    }
+    .notice-bar marquee { font-size: 14px; }
+
+    /* ===== HERO BANNER ===== */
+    .hero-banner {
+      color: #fff;
+      text-align: center;
+      padding: 120px 20px;
+      background: rgba(0,0,0,0.4); /* overlay for readability */
+    }
+    .hero-banner h1 { font-weight: 700; font-size: 36px; }
+    .hero-banner p { font-size: 18px; margin-bottom: 20px; }
+    .hero-banner .highlight {
+      font-size: 16px; font-weight: 600; color: #ffd700;
+    }
+    .hero-banner .btn-warning {
+      font-weight: 600; padding: 12px 30px; font-size: 18px;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      position: fixed;
+      bottom: 0; left: 0;
+      width: 100%;
+      background: #001f3f;
+      color: #fff;
+      padding: 20px 0;
+      font-size: 14px;
+      transform: scale(1);       /* lock size */
+      transform-origin: bottom;
+      z-index: 999;
+    }
+    footer h4 { color: #ffd700; font-weight: 600; }
+    footer a { color: #fff; }
+    footer a:hover { color: #ffd700; text-decoration: underline; }
+    footer hr { border-color: #666; }

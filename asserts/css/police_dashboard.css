@@ -1,0 +1,460 @@
+/* ===========================
+   GLOBAL STYLES
+=========================== */
+body {
+  margin: 300px;
+  font-family: 'Segoe UI', sans-serif;
+  background: url('../images/backgroundimage.png') no-repeat center center fixed;
+  background-size: cover;
+  padding-bottom: 600px;
+}
+/*logout style*/
+.loader {
+  border: 8px solid #f3f3f3;
+  border-top: 8px solid #3498db;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: spin 1s linear infinite;
+
+}
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+/* ===========================
+   FOOTER
+=========================== */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 10px;
+  width:150%;
+  height: 30%;
+  background:#354F82;
+  color:#fff;
+  padding:20px 0;
+  z-index: 1000;
+  font-size: 20px;
+  padding-bottom:50px;
+
+}
+.footer-map {
+  position: absolute;
+  bottom: 200px;
+  left: 100px;
+  width:20%;
+  height: 100%;
+  border: 3px solid #2F9690; 
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.6);
+  overflow: hidden;
+  bottom: 0; 
+              
+}
+.footer {
+  position: relative;       /* parent container */
+  width: 100%;
+  height: auto;             /* footer grows naturally */
+}
+
+/* Make social media row larger */
+.footer-social {
+  font-size: 26px; /* bigger text */
+  padding: 25px 0;
+
+}
+
+.footer-social h4 {
+  font-size: 28px;
+  color: #63D60B;
+  margin-bottom: 15px;
+  border-top:1px
+  solid #444; 
+  padding-top:15px;
+
+}
+
+.footer-social a {
+  font-size: 50px; /* bigger icons */
+  margin: 3 15px;
+  transition: transform 0.3s ease;
+
+}
+
+.footer-social a:hover {
+  transform: scale(5.2); /* zoom effect on hover */
+  color: #63D60B;
+}
+
+/* Make copyright smaller */
+.footer-copy {
+  font-size: 30px; /* smaller text */
+  opacity: 0.8;    /* faded look */
+}
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+
+  color: #fff;
+  padding: 20px;
+}
+
+.footer-box {
+  width: 45%;
+}
+
+.footer-box h4 {
+  margin-bottom: 50px;
+  color: #f1c40f;
+  font-size: 30px;
+}
+
+.footer-box a {
+  color: #1abc9c;
+  text-decoration: none;
+}
+
+.footer-box a:hover {
+  text-decoration: underline;
+  color: blue;
+
+}
+
+.footer-box ul {
+  list-style: none;
+  padding: 0;
+
+}
+
+.footer-box ul li {
+  margin: 5px 0;
+
+}
+
+ 
+/* ===========================
+   SIDEBAR
+=========================== */
+.sidebar {
+  position: fixed;
+  top: 120px; /* sits below logo strip + navbar */
+  left: 0;
+  height: calc(100% - 120px);
+  width: 260px;
+  background: #354F82;
+  padding-top: 30px;
+  color: #0F0C0C;
+  overflow-y: auto;
+  font-size: 18px;
+  padding-bottom:600px;
+  font-size: 20px;
+  text-align: center;
+  font-weight: bold;
+
+}
+
+.sidebar h3 {
+  color: #ffd700;
+  margin: 20px 0;
+  text-align: center;
+  font-size: 30px;
+  border-bottom: 2px solid #ffd700;
+  padding-bottom: 10px;
+  font-weight: bold;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 15px 0;
+}
+
+.sidebar ul li a {
+  color: #fff;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  background-color: #060D42;
+  margin: 0 15px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.6);
+  transition: all 0.3s ease;
+  border-radius: 80px; 
+}
+
+.sidebar ul li a i {
+  margin-right: 10px; /* space between icon and text */
+}
+
+.sidebar ul li a:hover {
+  background-color: #ffd700;
+  color: #000;
+  box-shadow: 0 0 12px #ffd700;
+  transform: translateX(8px);
+}
+
+/* ===========================
+   NAVBAR FORM
+=========================== */
+.navbar-form {
+  margin:0px;
+}
+.navbar-form input[type="text"] {
+  border-radius:400px;
+  padding:10px;
+  color:#0B1EA3;
+}
+
+/* ===========================
+   MAIN CONTENT
+=========================== */
+.main-content {
+  margin-left:260px;
+  padding:80px 20px 20px 20px;
+}
+
+/* ===========================
+   LOGO STRIP (HEADER)
+=========================== */
+.logo-strip {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 120px; /* taller strip for breathing space */
+  background: #354F82;
+  padding: 20px 0;
+  border-bottom: 3px solid #ffd700;
+  z-index: 1030;
+  height: 140px; /* taller strip */
+  padding: 30px 0; /* more vertical space */
+}
+
+.main-content {
+  margin-left: 260px;
+  padding: 220px 20px 20px 20px; /* extra top padding */
+}
+
+.logo-strip .row .col-md-4 {
+  text-align: center; /* center logos and text */
+}
+
+.logo-strip img {
+  height: 80px; /* bigger logos */
+}
+
+.navbar-fixed-top {
+  top: 140px; /* matches logo-strip height */
+}
+
+.navbar-brand {
+  font-size: 22px; /* larger brand text */
+}
+
+/* ===========================
+   PANELS
+=========================== */
+.panel {
+  transition: all 0.3s ease;
+}
+
+.panel:hover {
+  transform: translateY(-8px); /* moves box upward */
+  box-shadow: 0 0 15px #0B1EA3; /* glowing effect */
+}
+
+/* ===========================
+   WELCOME BANNER
+=========================== */
+.welcome-banner {
+  background: rgba(10, 42, 94, 0.5); /* deep blue, 50% transparency */
+  padding: 20px;
+  text-align: center;
+  margin: 20px auto;
+  border-radius: 10px;
+  width: 90%;
+  box-shadow: 0 0 15px rgba(0,0,0,0.6);
+}
+
+.welcome-banner h2 {
+  color: #ffd700; /* gold text */
+  font-weight: bold;
+  font-size: 24px;
+  margin: 0;
+}
+
+/* ===========================
+   DASHBOARD
+=========================== */
+.dashboard-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.dashboard-box {
+  width: 260px;
+  text-align: center;
+}
+
+.panel {
+  border: 4px solid #fff;
+  border-radius: 12px;
+  height: 220px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  box-shadow: 0 0 12px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.panel:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 18px #0B1EA3; /* blue glow */
+}
+
+.panel-heading {
+  font-weight: bold;
+  font-size: 18px;
+  background-color: rgba(255, 215, 0, 0.85);
+  color: #000;
+  border-bottom: 3px solid #fff;
+}
+
+.panel-buttons {
+  margin-top: 12px;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+.btn-red {
+  background: #BF0033 !important;
+  color: #fff !important;
+  margin: 6px 0;
+  display: block;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.btn-blue {
+  background: #112D70 !important;
+  color: #fff !important;
+  margin: 6px 0;
+  display: block;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.btn-red:hover, .btn-blue:hover {
+  box-shadow: 0 0 12px #ffd700;
+  transform: scale(1.05);
+}
+
+/* ===========================
+   MAIN CONTENT (SECOND DEFINITION)
+=========================== */
+.main-content {
+  margin-left: 260px; /* leaves space for sidebar */
+  padding: 160px 20px 20px 20px; /* top padding for logo strip + navbar */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centers horizontally */
+}
+
+.welcome-banner {
+  background: rgba(10, 42, 94, 0.5);
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  width: 80%; /* centered width */
+  box-shadow: 0 0 15px rgba(0,0,0,0.6);
+}
+
+.dashboard-row {
+  display: flex;
+  justify-content: center; /* centers boxes */
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+/* ===========================
+   HEADER STRIP (GROUPED LOGOS + ACTIONS)
+=========================== */
+.logo-strip {
+  background: #354F82;
+  padding: 45px 0;
+}
+
+.logos-group {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 50px;
+}
+
+.logo-item {
+  text-align: center;
+}
+
+.logo-item img {
+  height: 60px;
+}
+
+.logo-text {
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.actions-group {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 100px;
+}
+
+.actions-group .nav-link {
+  color: #ffd700;
+  font-size: 30px;
+}
+
+.actions-group input[type="text"] {
+  width: 350px;
+  font-size: 14px;
+  padding: 10px;
+}
+
+.actions-group .btn-danger,
+.actions-group .btn-warning {
+  font-size: 14px;
+  padding: 5px 10px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+    text-align: center;
+  }
+  .logos-group,
+  .actions-group {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .actions-group input[type="text"] {
+    width: 100%;
+    margin-top: 10px;
+  }
+}
